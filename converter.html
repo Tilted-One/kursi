@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>კონვერტერი — ლარის კურსი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">₾</span>
+        <span>
+          <b>ლარის კურსი</b>
+          <small>ვალუტის გაცვლითი კურსები</small>
+        </span>
+      </a>
+    </div>
+    <nav class="nav">
+      <div class="container">
+        <a href="index.html">კურსები</a>
+        <a href="converter.html" class="active">კონვერტერი</a>
+        <a href="history.html">ისტორია</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>ვალუტის კონვერტერი</h1>
+    <p class="text">თანხა გადაიყვანება ეროვნული ბანკის დღევანდელი კურსით.</p>
+
+    <form class="form-row" id="converter-form" novalidate>
+      <div class="field">
+        <label for="amount">თანხა</label>
+        <input type="number" id="amount" value="100" min="0" step="any">
+      </div>
+      <div class="field wide">
+        <label for="from">ვალუტიდან</label>
+        <select id="from"></select>
+      </div>
+      <button type="button" class="swap" id="swap" title="ადგილების გაცვლა">⇄</button>
+      <div class="field wide">
+        <label for="to">ვალუტაში</label>
+        <select id="to"></select>
+      </div>
+      <button type="submit" class="button">გადაყვანა</button>
+    </form>
+
+    <p class="error" id="error"></p>
+
+    <div id="result" hidden>
+      <p class="result-main" id="result-main"></p>
+      <p class="text" id="result-rate"></p>
+
+      <h2>სწრაფი გადაყვანა</h2>
+      <table class="table">
+        <tbody id="quick-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      მონაცემები: <a href="https://nbg.gov.ge" target="_blank">საქართველოს ეროვნული ბანკი</a>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/converter.js"></script>
+</body>
+</html>

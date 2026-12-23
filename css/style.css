@@ -1,0 +1,343 @@
+:root {
+  --text: #222222;
+  --gray: #6b6b6b;
+  --line: #e3e3e3;
+  --light: #f3f3f3;
+  --dark: #3b3e43;
+  --teal: #5e9692;
+  --teal-dark: #4a7a76;
+  --red: #d9363e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Noto Sans Georgian", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: #ffffff;
+}
+
+main {
+  flex: 1;
+  padding-bottom: 48px;
+}
+
+a {
+  color: var(--teal);
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  height: 88px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: 3px solid var(--dark);
+  border-radius: 50%;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.logo b {
+  display: block;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.logo small {
+  display: block;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.nav {
+  background: var(--dark);
+}
+
+.nav .container {
+  display: flex;
+}
+
+.nav a {
+  padding: 18px 24px;
+  font-size: 17px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  background: #4b4f55;
+}
+
+.nav a.active {
+  font-weight: 700;
+  background: var(--teal);
+}
+
+h1 {
+  margin: 40px 0 8px;
+  font-size: 24px;
+}
+
+h2 {
+  margin: 32px 0 8px;
+  font-size: 18px;
+}
+
+.text {
+  margin: 0;
+  color: var(--gray);
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 28px 0 24px;
+}
+
+.field {
+  flex: 1;
+  min-width: 150px;
+}
+
+.field.wide {
+  flex: 2;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+input,
+select {
+  width: 100%;
+  height: 50px;
+  padding: 0 14px;
+  font: inherit;
+  color: var(--text);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: -1px;
+}
+
+.button,
+.swap {
+  height: 50px;
+  padding: 0 28px;
+  font: inherit;
+  border: 1px solid var(--teal);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.button {
+  color: #ffffff;
+  background: var(--teal);
+}
+
+.button:hover {
+  background: var(--teal-dark);
+  border-color: var(--teal-dark);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.swap {
+  padding: 0 16px;
+  color: var(--teal);
+  background: #ffffff;
+}
+
+.swap:hover {
+  background: var(--light);
+}
+
+.error {
+  margin: -8px 0 20px;
+  font-size: 14px;
+  color: var(--red);
+}
+
+.error:empty {
+  display: none;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+  color: var(--gray);
+  border-bottom: 2px solid var(--line);
+}
+
+.table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.table tbody tr:hover {
+  background: var(--light);
+}
+
+.table .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.code {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.code:hover {
+  color: var(--teal);
+}
+
+.arrow {
+  margin-right: 6px;
+  font-size: 12px;
+}
+
+.up {
+  color: var(--red);
+}
+
+.down {
+  color: var(--teal);
+}
+
+.message {
+  padding: 32px 12px;
+  text-align: center;
+  color: var(--gray);
+}
+
+.table .message.error {
+  color: var(--red);
+}
+
+.result-main {
+  margin: 0;
+  font-size: 28px;
+}
+
+.summary {
+  margin: 16px 0 0;
+}
+
+.footer {
+  padding: 24px 0;
+  font-size: 14px;
+  color: var(--gray);
+  background: var(--light);
+}
+
+@media (max-width: 600px) {
+  .top {
+    height: 72px;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 21px;
+  }
+
+  .logo b {
+    font-size: 18px;
+  }
+
+  .nav .container {
+    padding: 0;
+  }
+
+  .nav a {
+    flex: 1;
+    padding: 14px 8px;
+    font-size: 15px;
+    text-align: center;
+  }
+
+  h1 {
+    margin-top: 28px;
+    font-size: 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .field {
+    flex: none;
+  }
+
+  .swap {
+    align-self: center;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 6px;
+    font-size: 14px;
+  }
+
+  .result-main {
+    font-size: 22px;
+  }
+}

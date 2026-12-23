@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ისტორია — ლარის კურსი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">₾</span>
+        <span>
+          <b>ლარის კურსი</b>
+          <small>ვალუტის გაცვლითი კურსები</small>
+        </span>
+      </a>
+    </div>
+    <nav class="nav">
+      <div class="container">
+        <a href="index.html">კურსები</a>
+        <a href="converter.html">კონვერტერი</a>
+        <a href="history.html" class="active">ისტორია</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>კურსის ისტორია</h1>
+    <p class="text">აირჩიე ვალუტა და თარიღი და ნახე, როგორ შეიცვალა კურსი დღევანდელთან შედარებით.</p>
+
+    <form class="form-row" id="history-form" novalidate>
+      <div class="field wide">
+        <label for="currency">ვალუტა</label>
+        <select id="currency"></select>
+      </div>
+      <div class="field">
+        <label for="date">თარიღი</label>
+        <input type="date" id="date" min="2000-01-01">
+      </div>
+      <button type="submit" class="button" id="submit-button">ნახვა</button>
+    </form>
+
+    <p class="error" id="error"></p>
+
+    <div id="result" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      მონაცემები: <a href="https://nbg.gov.ge" target="_blank">საქართველოს ეროვნული ბანკი</a>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/history.js"></script>
+</body>
+</html>
